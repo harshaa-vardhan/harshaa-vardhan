@@ -90,6 +90,6 @@ I'm passionate about software development, web technologies, and database manage
 
 ### Thanks for visiting my profile! 😊
 
-**Learning • Building • Growing 🚀**
+
 
 </div>
